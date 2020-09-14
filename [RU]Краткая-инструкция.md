@@ -9,4 +9,4 @@
 ## **Требования:**
 - установленный Python 3.6+
 
-![Краткая инструкция](https://i.imgur.com/4TihSxf.jpg)
+![Краткая инструкция](https://i.imgur.com/pOBnotg.jpg)
